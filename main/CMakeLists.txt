@@ -161,6 +161,7 @@ set(SRC_FILES
   ${SRC}/app/app.cpp
   ${SRC}/app/app_brushes.cpp
   ${SRC}/app/app_menus.cpp
+  ${SRC}/app/extension_manager.cpp
   ${SRC}/app/app_options.cpp
   ${SRC}/app/app_render.cpp
   ${SRC}/app/cmd.cpp
@@ -422,7 +423,9 @@ set(SRC_FILES
   ${SRC}/app/resource_finder.cpp
   ${SRC}/app/script/api/app_script.cpp
   ${SRC}/app/script/api/button_script.cpp
+  ${SRC}/app/script/api/events_script.cpp
   ${SRC}/app/script/api/child_process_script.cpp
+  ${SRC}/app/script/api/child_process_script_wasm.cpp
   ${SRC}/app/script/api/cel_script.cpp
   ${SRC}/app/script/api/colormode_script.cpp
   ${SRC}/app/script/api/console_script.cpp
@@ -435,6 +438,7 @@ set(SRC_FILES
   ${SRC}/app/script/api/dropdown_script.cpp
   ${SRC}/app/script/api/file_script.cpp
   ${SRC}/app/script/api/linklabel_script.cpp
+  ${SRC}/app/script/api/luadialog_script.cpp
   ${SRC}/app/script/api/listbox_script.cpp
   ${SRC}/app/script/api/slider_script.cpp
   ${SRC}/app/script/api/textbox_script.cpp
@@ -450,6 +454,7 @@ set(SRC_FILES
   ${SRC}/app/script/api/palette_script.cpp
   ${SRC}/app/script/api/palettelistbox_script.cpp
   ${SRC}/app/script/api/pixelcolor_script.cpp
+  ${SRC}/app/script/api/primitives_script.cpp
   ${SRC}/app/script/api/selection_script.cpp
   ${SRC}/app/script/api/server_script.cpp
   ${SRC}/app/script/api/sprite_script.cpp
@@ -457,6 +462,7 @@ set(SRC_FILES
   ${SRC}/app/script/api/timer_script.cpp
   ${SRC}/app/script/api/storage_script.cpp
   ${SRC}/app/script/app_scripting.cpp
+  ${SRC}/app/script/script_events.cpp
   ${SRC}/app/script/script_menu.cpp
   ${SRC}/app/script/script_permission_dialog.cpp
   ${SRC}/app/script/script_permissions.cpp
